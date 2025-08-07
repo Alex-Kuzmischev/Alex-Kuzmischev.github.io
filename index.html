@@ -1,0 +1,175 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Визитка</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #f2f2f2;
+      color: #333;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    header {
+      background: linear-gradient(135deg, #6d5dfc, #c183ff);
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-weight: 300;
+    }
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      object-fit: cover;
+      margin: 20px auto;
+      display: block;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #fafafa;
+      padding: 10px 0;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #6d5dfc;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #c183ff;
+    }
+    section {
+      padding: 30px 20px;
+    }
+    .about, .contacts {
+      margin-bottom: 30px;
+    }
+    .about h2, .services h2, .contacts h2 {
+      margin-bottom: 15px;
+      color: #6d5dfc;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+    .service-card {
+      background: #fafafa;
+      padding: 20px;
+      border-radius: 6px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .service-card h3 {
+      margin-bottom: 10px;
+      color: #333;
+    }
+    .service-card p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+    .contacts a {
+      display: inline-block;
+      margin-right: 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    .contacts a:hover {
+      color: #6d5dfc;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+      background: #fafafa;
+      color: #777;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .profile-img {
+        width: 120px;
+        height: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="my.png" alt="Ваше фото" class="profile-img" />
+      <h1>Алексей Кузьмищев</h1>
+      <p>Manual QA Engineer</p>
+    </header>
+    <nav>
+      <a href="#about">Обо мне</a>
+      <a href="#services">Навыки</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <section id="about" class="about">
+      <h2>Обо мне</h2>
+      <p>Привет! Я занимаюсь тестированием сайтов и приложений более 1.5 лет,
+         внимателен к деталям и всегда открыт для новых идей и сотрудничества.</p>
+    </section>
+    <section id="services" class="services">
+      <h2>Навыки</h2>
+      <div class="service-card">
+        <h3>Тестирование API</h3>
+        <p>Insomnia, Postman.</p>
+      </div>
+      <div class="service-card">
+        <h3>Ручное тестирование</h3>
+        <p>риемочное, модульное, интеграционное, регрессионное тестирование, smoke тестирование Web и мобильных приложений ( DevTools, Charles Proxy).</p>
+      </div>
+      <div class="service-card">
+        <h3>Репорт ошибок и контроль их исправления</h3>
+        <p>Jira,Разработка тест-кейсов, чек-листов (Test Rail, Test IT)</p>
+      </div>
+    </section>
+    <section id="contacts" class="contacts">
+      <h2>Контакты</h2>
+      <a href="kuzmischev-ay@yandex.ru">kuzmischev-ay@yandex.ru</a>
+      <a href="tel:88005555535">8 (800) 555-55-35</a>
+      <p>г. Пермь, Россия</p>
+    </section>
+    <footer>
+      © 2025 Алексей Кузьмищев. Все права защищены.
+    </footer>
+  </div>
+</body>
+</html>
+```
